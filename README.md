@@ -2,11 +2,11 @@
 Sistem Pendukung Keputusan pemilihan guru dengan kinerja terbaik - SDN Tengah 08 Jakarta Timur.
 
 ## Anggota Tim
-- (isi nama) - feature/login
-- (isi nama) - feature/data-guru
-- (isi nama) - feature/kriteria-bobot
-- (isi nama) - feature/input-nilai
-- (isi nama) - feature/topsis-laporan
+- (Iar sanjumahlan) - feature/login
+- (asdin mahu) - feature/data-guru
+- (adiman letsoin) - feature/kriteria-bobot
+- (nadel ibrahim) - feature/input-nilai
+
 
 ## Struktur
 - `src/classes/` : User, Guru, Kriteria, Periode, Penilaian, HasilTOPSIS, Laporan (sesuai class diagram)
